@@ -1,0 +1,18 @@
+.btn-blue {
+	background-color: rgb(26, 61, 100);
+	color:white;
+	transition: background-color 0.4s ease;
+	padding:15px 20px;
+	border-radius:4px;
+	font-family:"roboto",sans-serif;
+	font-weight:bold;
+	text-decoration:none ;
+}
+
+.btn-blue:hover {
+	background-color : rgb(51, 161, 224);
+	color:white;
+	font-family:"roboto",sans-serif;
+	font-weight:bold;
+	text-decoration: none;
+} 
